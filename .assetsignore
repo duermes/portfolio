@@ -1,0 +1,12 @@
+# Files that must NOT be published as part of the website
+.git
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+wrangler.jsonc
+package.json
+package-lock.json
+bun.lock
+bun.lockb
+README.md
