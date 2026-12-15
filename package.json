@@ -1,0 +1,13 @@
+{
+  "name": "lorena-kim-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Space-themed personal portfolio of Lorena Kim",
+  "scripts": {
+    "dev": "live-server --port=3000 --open=./index.html",
+    "start": "live-server --port=3000 --no-browser"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lorena Kim · Portfolio</title>
+<meta name="claude:search" content="Space-themed personal portfolio of a software engineer: a night sky with twinkling stars, shooting stars and yellow constellations that draw themselves. It has tabs for home, her story and motivations, an experience timeline, awards, and projects, each with its own page showing the mission, motivation, how it works and a photo gallery. Similar to a developer personal website or an interactive star map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=DM+Sans:opsz,wght@9..40,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="hl"><stop offset="0" stop-color="#ffd95a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd95a" stop-opacity="0"/></radialGradient>
+<radialGradient id="hlv"><stop offset="0" stop-color="#8b7cf6" stop-opacity=".4"/><stop offset="1" stop-color="#8b7cf6" stop-opacity="0"/></radialGradient>
+</defs></svg>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="aur" aria-hidden="true"></div>
+<nav aria-label="Main">
+<div class="wrap">
+<a class="brand" href="#home"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 28 128 34 148 52 156 78 158 100 184 104 176 122 158 124 154 150 138 166 100 172 62 166 46 150 42 124 24 122 16 104 42 100 44 78 52 52 72 34Z" fill="none" stroke="#ffd95a" stroke-width="7" stroke-linejoin="round"/><circle cx="80" cy="84" r="9" fill="#fff4c7"/><circle cx="120" cy="84" r="9" fill="#fff4c7"/><path d="M90 100h20l-10 12z" fill="#ffd95a"/></svg>Lorena Kim</a>
+<div class="links">
+<a href="#home" data-r="home">Home</a>
+<div class="dd"><button class="ddb" aria-expanded="false" aria-controls="m-about">About<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+<div class="menu" id="m-about"><a href="#story">My story</a><a href="#experience">Experience</a><a href="#awards">Awards</a></div></div>
+<div class="dd"><button class="ddb" aria-expanded="false" aria-controls="m-proj">Projects<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+<div class="menu" id="m-proj"></div></div>
+<a href="#contact">Contact</a>
+</div>
+<button class="mbtn" id="mbtn" aria-expanded="false" aria-controls="mpanel">Menu</button>
+</div>
+<div class="mpanel" id="mpanel" hidden></div>
+</nav>
+
+
+<main>
+<div data-view="home">
+<header id="hero">
+<div class="wrap hero">
+<div>
+<p class="kick" style="opacity:0;animation:up .8s .1s forwards">Hi, I'm</p>
+<h1 class="name" aria-label="Lorena Kim"><span>L</span><span>o</span><span>r</span><span>e</span><span>n</span><span>a</span> <em><span>K</span><span>i</span><span>m</span></em></h1>
+<p class="lead">Software engineer from <b>Lima, Peru</b>. I build with <b>AI, data and algorithms</b>. I love analyzing data and uncovering the patterns hidden in it, whether in large datasets, complex systems or space observations. Above all, I enjoy <b>solving challenging problems</b> that call for creative solutions.</p>
+<div class="cta"><a class="btn pri" href="#projects">See my work</a><a class="btn" href="https://github.com/duermes"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</a><a class="btn" href="https://linkedin.com/in/duermes"><i class="devicon-linkedin-plain" aria-hidden="true"></i>LinkedIn</a></div>
+</div>
+<div class="chick" id="chick" title="Click to draw it again">
+<div class="cn" data-s="chick" data-fly="1"></div>
+</div>
+</div>
+</header>
+
+<section id="about" class="band">
+<div class="wrap about">
+<div class="txt">
+<h2 class="rv" style="margin-bottom:28px">Who am I?</h2>
+<p class="rv">I hold a Bachelor's degree in <b>Software Engineering</b> from Universidad Tecnológica del Perú, where I graduated among the top students of my program and received an <b>Academic Excellence</b> award.</p>
+<p class="rv">I love taking part in <b>hackathons</b>: they let me develop ideas creatively and turn them into working solutions in a matter of hours.</p>
+<p class="rv">What I enjoy most is <b>working with data and solving problems</b>. I like finding the patterns hidden in them, which is also why I'm drawn to <b>mathematics</b> and <b>space</b>. Lately, I've become curious about how <b>anti-cheat systems</b> for Minecraft work. In short, anything that poses a challenge and calls for analysis and creative solutions catches my attention.</p>
+<p class="rv">These days I focus on <b>research</b>. My thesis proposes a <b>scoring method for synthetic parallel data</b> to fine-tune Spanish–Quechua machine translation, and in January I'm joining the <b>Instituto Geofísico del Perú (IGP)</b>, in its Geospace Sciences directorate.</p>
+<p class="rv">Beyond that, I volunteer on <b>Chasqui II</b>, a project to launch a nanosatellite into space, as part of its <b>AOCS</b> (Attitude and Orbit Control Subsystem) team.</p>
+<div class="cta rv"><a class="btn" href="#story">Read my story →</a></div>
+<div class="facts rv">
+<div><strong>1st</strong><span>MEC-Hackathon, PERUMEC 2026</span></div>
+<div><strong>1st</strong><span>Competitive programming, CIIS 2026</span></div>
+<div><strong>7</strong><span>hackathons as team lead</span></div>
+<div><strong>Top 5%</strong><span>Academic excellence, UTP</span></div>
+</div>
+</div>
+<div class="side">
+<figure class="ph rv"><img src="assets/img/me.jpg" alt="Lorena in a wide sun hat, crouching on the grass and reaching out to an alpaca" loading="lazy"></figure>
+<div class="cn scrub" data-s="girl" id="girl"></div>
+</div>
+</div>
+</section>
+
+<section id="stack" class="band" style="padding-block:clamp(48px,7vw,96px)">
+<div class="wrap stk"><div><p class="kick">My toolbox</p><h2>Stack</h2></div><p></p></div>
+<div class="marq" aria-label="Technologies"><div class="row" id="r1"></div><div class="row rev" id="r2"></div></div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="head"><div><p class="kick rv">Missions</p><h2 class="rv">Featured projects</h2></div><a class="btn rv" href="#projects">All projects →</a></div>
+<div class="grid" id="feat"></div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap"><div class="next rv">
+<div class="cn" data-s="rocket"></div>
+<div><p class="kick">Next mission</p><h2>Master's degree and research</h2>
+<p>I'm preparing to pursue a master's degree in Computer Science to deepen my expertise in the areas that drive me most: data and problem solving.</p></div>
+</div></div>
+</section>
+<section id="contact" class="band">
+<div class="wrap">
+<p class="kick rv">Open a communication channel</p>
+<h2 class="rv">Shall we build something together?</h2>
+<p class="rv">I'm open to research projects, internships and collaborations in AI, data and software.</p>
+<div class="cta rv"><a class="btn pri" href="https://linkedin.com/in/duermes"><i class="devicon-linkedin-plain" aria-hidden="true"></i>Message me on LinkedIn</a><a class="btn" href="https://github.com/duermes"><i class="devicon-github-original" aria-hidden="true"></i>github.com/duermes</a><a class="btn" href="mailto:lorena.kim@omegaup.com"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 6h18v12H3z M3 7l9 6 9-6"/></svg>lorena.kim@omegaup.com</a><button class="btn" type="button" id="dc" title="Copy my Discord username"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M19.3 5.3A16.5 16.5 0 0 0 15.2 4l-.5 1a15 15 0 0 0-5.4 0l-.5-1a16.5 16.5 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.6 16.6 0 0 0 5 2.5l1.1-1.7c-.6-.2-1.2-.5-1.7-.8l.4-.3a11.8 11.8 0 0 0 11 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.3-.7-8-2-11.4zM8.5 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg><span>Discord: duermes</span></button></div>
+</div>
+</section>
+</div>
+
+<div data-view="story" hidden>
+<section class="band top">
+<div class="wrap">
+<div class="intro sh">
+<div><p class="kick rv">My story</p><h1 class="rv">Curious by nature</h1>
+<p class="lead rv">I'm Lorena, a 22-year-old from Peru, born in 2004. Ever since I was a child, I've loved a good challenge, and I give my all to the things I care about.</p></div>
+<div class="port rv"><div class="orbit" aria-hidden="true"></div><img src="assets/img/story/portrait.jpg" alt="Selfie of Lorena smiling with glasses, making a peace sign"></div>
+</div>
+<div class="saga">
+<article class="ch rv"><div class="yr"><span>2004</span><small>Lima, Peru</small></div><div class="bd"><h3>Where it all began</h3><p><b>In 2004</b>, I was born in Peru. As a kid I was always ready to try something new, from ballet to school performances, and once something won my heart, I gave it everything.</p><div class="pics"><figure class="pol" style="--r:-2.5deg"><img src="assets/img/story/ballet.jpg" alt="Young Lorena on stage in a ballet performance with hoops" loading="lazy"><figcaption>Ballet days</figcaption></figure><figure class="pol" style="--r:1.8deg"><img src="assets/img/story/school.jpg" alt="Primary school students in costume for a school performance" loading="lazy"><figcaption>Primary school performances</figcaption></figure></div></div></article>
+<article class="ch rv"><div class="yr"><span>2007</span><small>Age 3</small></div><div class="bd"><h3>On the mat</h3><p><b>In 2007</b>, at just three years old, I stepped onto a taekwondo mat for the first time. I kept training for years, competed in regional championships and earned a <b>1st Dan black belt</b> certified by Kukkiwon. Taekwondo taught me discipline, and how to get back up every single time.</p><div class="pics"><figure class="pol" style="--r:-1.5deg"><img src="assets/img/story/taekwondo-4.jpg" alt="Young Lorena in her taekwondo uniform wearing a medal" loading="lazy"><figcaption>My first medals, age 4</figcaption></figure><figure class="pol" style="--r:2.2deg"><img src="assets/img/story/taekwondo-6.jpg" alt="Two young taekwondo athletes with medals at a championship" loading="lazy"><figcaption>Competing at age 6</figcaption></figure></div></div></article>
+<article class="ch rv"><div class="yr"><span>2017</span><small>Age 13</small></div><div class="bd"><h3>Falling for the piano</h3><p><b>In 2017</b>, at 13, I started playing the piano and fell completely in love with it. I dreamed of becoming a pianist, so I practiced like one: two five-hour sessions, every single day.</p><div class="media"><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/8m_WuwmDnfg" title="Lorena playing the piano" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><div class="pics"><figure class="pol" style="--r:-2deg"><img src="assets/img/story/piano-minecraft.jpg" alt="A pixelated Minecraft diamond sword toy resting on a piano next to a panda plush" loading="lazy"><figcaption>My piano, guarded by my Minecraft sword</figcaption></figure></div></div></div></article>
+<article class="ch rv"><div class="yr"><span>2021</span><small>Age 17</small></div><div class="bd"><h3>Letting go</h3><p><b>In 2021</b>, at 17, I made one of the hardest decisions of my life and let that dream go. Without my family's support, and after years of studying alone for up to ten hours a day, I was exhausted and frustrated. Looking back, it showed me how deeply I can commit to something I love.</p></div></article>
+<article class="ch rv"><div class="yr"><span>2022</span><small>Age 18</small></div><div class="bd"><h3>A small decision</h3><p><b>In 2022</b>, at 18, my grandparents gave me a new beginning: my grandfather offered to pay for my university studies. I chose <b>Software Engineering</b> because its curriculum included video game development. I was playing a lot back then and thought, half joking: maybe one day I could be an admin on Hypixel. I never imagined such a small decision would take me this far.</p></div></article>
+<article class="ch rv"><div class="yr"><span>2023</span><small>Third semester</small></div><div class="bd"><h3>Learning to build</h3><p><b>In 2023</b>, I joined the <b>IEEE Computer Society branch at UTP</b> because I wanted to do research beyond my classes. Through <b>Oracle Next Education with Alura</b> I learned to code early: Java was my first language and Spring Boot my first framework.</p></div></article>
+<article class="ch rv"><div class="yr"><span>2024</span><small>Age 20</small></div><div class="bd"><h3>Facing my fears</h3><p>I was obsessed with studying, yet deeply insecure about my abilities. So <b>in 2024</b> I started going to hackathons to face my fears and find out where I really stood. At my very first one, the <b>NTT DATA hackathon</b>, my team placed 4th among more than 100 teams. Soon after, we won first place in a track at the <b>Sherry Minithon</b>. I also competed at the RIMAC Hackathon and NASA Space Apps. We didn't win those, but they taught me to learn fast and keep going.</p><div class="pics"><figure class="pol" style="--r:-1.8deg"><img src="assets/img/story/nttdata.jpg" alt="Lorena presenting her team project on stage at the NTT DATA hackathon" loading="lazy"><figcaption>Pitching Dentisecure, my first hackathon</figcaption></figure><figure class="pol" style="--r:2deg"><img src="assets/img/story/rimac.jpg" alt="Lorena standing by the RIMAC sign at the hackathon venue" loading="lazy"><figcaption>RIMAC Hackathon, Lima</figcaption></figure></div></div></article>
+<article class="ch rv"><div class="yr"><span>2026</span><small>Mid-year</small></div><div class="bd"><h3>Giving back and researching</h3><p><b>In 2026</b>, I joined <b>CODED</b>, a volunteer program that came to my university, where I trained teachers on how to teach Arduino robotics to kids and helped plan research projects. With my team I also took part in the <b>SIMBig 2026 Shared Task</b>, building a speech recognition system for Puno Quechua with an XLS-R model, beam-search decoding and a KenLM language model.</p></div></article>
+<article class="ch rv"><div class="yr"><span>Aug</span><small>2026 · Cusco</small></div><div class="bd"><h3>First place in Cusco</h3><p><b>In August</b>, I traveled to Cusco for PERUMEC, the Peruvian Engineering Convention, and my team won <b>first place at the MEC-Hackathon</b> with Fleet Optima.</p><div class="pics"><figure class="pol" style="--r:-2.2deg"><img src="assets/img/story/perumec-team.jpg" alt="Lorena and her teammates posing at the PERUMEC convention" loading="lazy"><figcaption>The Fleet Optima team</figcaption></figure><figure class="pol" style="--r:1.6deg"><img src="assets/img/story/perumec-awards.jpg" alt="Award ceremony on stage at PERUMEC" loading="lazy"><figcaption>The award ceremony</figcaption></figure></div></div></article>
+<article class="ch rv"><div class="yr"><span>Oct</span><small>2026</small></div><div class="bd"><h3>Reaching for space</h3><p><b>In October</b>, I returned to NASA Space Apps with a new team, and I joined the <b>AOCS team of Chasqui II</b>, a project to launch a nanosatellite into space.</p><div class="pics"><figure class="pol" style="--r:-1.6deg"><img src="assets/img/story/nasa-team-2026.jpg" alt="Lorena and her team in matching shirts at NASA Space Apps 2026" loading="lazy"><figcaption>NASA Space Apps 2026</figcaption></figure><figure class="pol" style="--r:2.4deg"><img src="assets/img/story/chasqui.jpg" alt="A model of the Chasqui nanosatellite structure on a desk" loading="lazy"><figcaption>Chasqui II</figcaption></figure></div></div></article>
+<article class="ch rv"><div class="yr"><span>Nov</span><small>2026 · Tacna</small></div><div class="bd"><h3>Champions in Tacna</h3><p><b>In November</b>, at CIIS in Tacna, my team won <b>first place in the competitive programming contest</b>.</p><div class="pics"><figure class="pol" style="--r:-2deg"><img src="assets/img/story/ciis-contest.jpg" alt="Students competing at computers during the programming contest" loading="lazy"><figcaption>During the contest</figcaption></figure><figure class="pol" style="--r:1.4deg"><img src="assets/img/story/ciis-winners.jpg" alt="Lorena and teammates with the organizers after the results" loading="lazy"><figcaption>The moment they announced the winners</figcaption></figure><figure class="pol" style="--r:-1deg"><img src="assets/img/story/ciis-trophy.jpg" alt="A trophy and the winners certificates" loading="lazy"><figcaption>Our trophy</figcaption></figure></div></div></article>
+<article class="ch rv"><div class="yr"><span>2027</span><small>What's next</small></div><div class="bd"><h3>Closer to the stars</h3><p><b>In January 2027</b>, I'm joining the Geospace Sciences directorate at the <b>Instituto Geofísico del Perú</b>. The girl who once dreamed of becoming a pianist now works with data from space, and I can't wait to see where the next challenge takes me.</p></div></article>
+</div>
+
+<div class="cta rv" style="margin-top:32px"><a class="btn" href="#experience">See my experience →</a><a class="btn" href="#awards">See my awards →</a></div>
+</div>
+</section>
+</div>
+
+<div data-view="experience" hidden>
+<section class="band top">
+<div class="wrap">
+<div class="intro"><div><p class="kick rv">Mission log</p><h1 class="rv">Experience</h1>
+<p class="lead rv">Research, internships and leadership: the roles that shaped how I work.</p></div>
+<div class="cn rv" data-s="code"></div></div>
+<div class="tl" id="tl"><div class="bar" id="bar"></div></div>
+<h2 class="sub rv">Education</h2>
+<div class="tl" id="edu"></div>
+</div>
+</section>
+</div>
+
+<div data-view="awards" hidden>
+<section class="band top">
+<div class="wrap">
+<div class="intro"><div><p class="kick rv">Hall of stars</p><h1 class="rv">Awards</h1>
+<p class="lead rv">Prizes and recognitions from hackathons, competitions, school and the taekwondo mat.</p></div>
+<div class="cn rv" data-s="trophy"></div></div>
+<div class="aw" id="aw"></div>
+<h2 class="sub rv">Certifications</h2>
+<div class="certs rv"><span><b>IELTS Academic</b> · Overall band 6.5</span><span><b>Alura</b> · Object-Oriented Java</span></div>
+</div>
+</section>
+</div>
+
+<div data-view="projects" hidden>
+<section class="band top">
+<div class="wrap">
+<div class="intro"><div><p class="kick rv">Missions</p><h1 class="rv">Projects</h1>
+<p class="lead rv">Hackathon prototypes, research and tools I've built. Open any mission to see why I built it, how it works and photos from the journey.</p></div>
+<div class="cn rv" data-s="rocket"></div></div>
+<div class="grid" id="all"></div>
+</div>
+</section>
+</div>
+
+<div data-view="project" hidden><section class="band top"><div class="wrap" id="pv"></div></section></div>
+</main>
+
+<footer><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 28 128 34 148 52 156 78 158 100 184 104 176 122 158 124 154 150 138 166 100 172 62 166 46 150 42 124 24 122 16 104 42 100 44 78 52 52 72 34Z" fill="none" stroke="#ffd95a" stroke-width="5" stroke-linejoin="round"/><circle cx="80" cy="84" r="7" fill="#fff4c7"/><circle cx="120" cy="84" r="7" fill="#fff4c7"/><path d="M92 100h16l-8 10z" fill="#ffd95a"/></svg>Made among the stars by Lorena Kim · 2026</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
