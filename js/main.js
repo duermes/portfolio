@@ -75,7 +75,7 @@ function renderProject(p){
  <div class="blocks"><div class="rv"><h2>The mission</h2>${[].concat(p.what).map(t=>`<p>${t}</p>`).join('')}${p.why?`<h2 style="margin-top:36px">Why I built it</h2><p>${p.why}</p>${p.whyFinal?'':'<p class="draft">Draft motivation, to be rewritten in my own words.</p>'}`:''}</div>
  <div class="rv"><h2>How it works</h2><ul>${p.how.map(h=>`<li>${h}</li>`).join('')}</ul>${ben}</div></div>
  ${quote}${vids}${road}${team}
- <div class="sec"><h2 class="rv">Gallery</h2><div class="gal rv">${photos}</div></div>
+ ${p.noGallery?'':`<div class="sec"><h2 class="rv">Gallery</h2><div class="gal rv">${photos}</div></div>`}
  <div class="pn"><a class="btn" href="#p-${prev.id}">← ${prev.name}</a><a class="btn" href="#p-${next.id}">${next.name} →</a></div>`;
  pv.querySelectorAll('.cn').forEach(build);
  pv.querySelectorAll('.rv').forEach(el=>io.observe(el));
